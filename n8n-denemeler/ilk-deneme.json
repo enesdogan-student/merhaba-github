@@ -1,0 +1,71 @@
+{
+  "name": "ilk-deneme",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "dda1e7b0-17e1-41af-bdb5-536f6b526363",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "5cfd6240-9c81-44a7-bc85-cbf0da309651",
+              "name": "musteri",
+              "value": "Test Musteri",
+              "type": "string"
+            },
+            {
+              "id": "b599d563-77bc-4acf-af79-70b4b98612c7",
+              "name": "mesaj",
+              "value": "Merhaba, randevu almak istiyorum",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.5,
+      "position": [
+        224,
+        0
+      ],
+      "id": "25a5c446-0082-42c1-b24a-af1a620a4e20",
+      "name": "Edit Fields"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "24e78044-b288-4bbe-b312-1c248735894d",
+  "meta": {
+    "instanceId": "746b2480361bb3d6f09264cdb511055c181890631b3556bae81307b2c403e614"
+  },
+  "nodeGroups": [],
+  "id": "tffenDtjCB5R34v0",
+  "tags": []
+}
